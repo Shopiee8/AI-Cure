@@ -1,5 +1,9 @@
 export const all_routes = {
   //Auth routes
+  roleSelection: "/role-selection",
+  adminLogin: "/admin-login",
+  doctorLogin: "/doctor-login",
+  patientLogin: "/patient-login",
   login: "/login",
   loginCover: "/login-cover",
   loginillustration: "/login-illustration",

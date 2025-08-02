@@ -242,6 +242,10 @@ import UiRating from "../components/pages/ui-modules/ui-interface/ui-advance/uiR
 import UiScrollbar from "../components/pages/ui-modules/ui-interface/ui-advance/uiScrollbar";
 import { all_routes } from "./all_routes";
 import { Navigate, Route } from "react-router";
+import RoleSelectionPage from "../../components/auth/RoleSelectionPage";
+import AdminLoginPage from "../../components/auth/AdminLoginPage";
+import DoctorLoginPage from "../../components/auth/DoctorLoginPage";
+import PatientLoginPage from "../../components/auth/PatientLoginPage";
 
 const routes = all_routes;
 
@@ -250,7 +254,31 @@ export const publicRoutes = [
   {
     path: "/react/template/",
     name: "Root",
-    element: <Navigate to={routes.loginCover} />,
+    element: <Navigate to={routes.roleSelection} replace />,
+    route: Route,
+  },
+  {
+    path: routes.roleSelection,
+    name: "Role Selection",
+    element: <RoleSelectionPage />,
+    route: Route,
+  },
+  {
+    path: routes.adminLogin,
+    name: "Admin Login",
+    element: <AdminLoginPage />,
+    route: Route,
+  },
+  {
+    path: routes.doctorLogin,
+    name: "Doctor Login",
+    element: <DoctorLoginPage />,
+    route: Route,
+  },
+  {
+    path: routes.patientLogin,
+    name: "Patient Login",
+    element: <PatientLoginPage />,
     route: Route,
   },
   {
